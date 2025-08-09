@@ -1,0 +1,6 @@
+[submodule "fe-public-complaint"]
+	path = fe-public-complaint
+	url = git@github.com:BramaAntoro/fe-public-complaint.git
+[submodule "be-public-complaint"]
+	path = be-public-complaint
+	url = git@github.com:BramaAntoro/be-public-complaint.git
